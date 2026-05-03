@@ -37,7 +37,6 @@
 | Web Server | Nginx | (via Nginx Proxy Manager) |
 | Containerization | Docker | Docker Compose |
 | CI/CD | GitHub Actions | - |
-| Hosting | Hetzner Cloud | 116.203.127.208 |
 
 ### Key Features
 
